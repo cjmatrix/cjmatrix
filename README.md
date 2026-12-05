@@ -4,7 +4,7 @@
 
 I build production multi-tenant SaaS, agentic LLM workflows (LangGraph, MCP) and event-driven microservices (gRPC, Kafka, SQS). I've shipped **three live products** and care about the unglamorous parts: concurrency, latency, observability and evals.
 
-🟢 **Open to AI Engineer / Backend Engineer roles** · [Email](mailto:yazeen.dev@gmail.com) · [LinkedIn](https://linkedin.com/in/yazeen-gp) · [Live: Schedulux](https://app.schedulux.xyz) · [Live: Nurons](https://nurons.me)
+🟢 **Open to AI Engineer / Backend Engineer roles** · [Email](mailto:yazeen.dev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yazeen-gp-69b321255) · [Live: Schedulux](https://app.schedulux.xyz) · [Live: Nurons](https://nurons.me)
 
 ---
 
@@ -21,7 +21,7 @@ I build production multi-tenant SaaS, agentic LLM workflows (LangGraph, MCP) and
 
 `NestJS` `Python` `LangGraph` `FastMCP` `gRPC` `Kafka` `SQS` `MongoDB` `Redis` `Qdrant` `K3s` `Terraform`
 
-### 🧠 [Nurons](https://github.com/cjmatrix/REPLACE-WITH-NURONS-REPO) — AI-native cognitive workspace · [Live](https://nurons.me)
+### 🧠 [Nurons](https://github.com/cjmatrix/Dendrite) — AI-native cognitive workspace · [Live](https://nurons.me)
 **What it is:** a study and knowledge workspace for students, researchers and engineers. Users upload PDFs and books and chat with an AI that answers from their own sources, branch off tangent chats that inherit the parent's context, follow visual learning roadmaps, and turn any answer into a spaced-repetition flashcard so it actually sticks. Entire folder setups can be shared with one link.
 
 - **Hybrid RAG:** semantic chunking, dense + BM25, LlamaParse OCR and Voyage AI reranking, with a two-tier Redis + Qdrant semantic cache (>0.90 similarity) that cuts external search calls.
@@ -30,7 +30,7 @@ I build production multi-tenant SaaS, agentic LLM workflows (LangGraph, MCP) and
 
 `Node.js` `React` `Qdrant` `BullMQ` `Redis` `Gemini` `Voyage AI` `AWS`
 
-### 🖥️ [NexGen PC Builder](https://github.com/cjmatrix/REPLACE-WITH-NEXGEN-REPO) — AI e-commerce platform
+### 🖥️ [NexGen PC Builder](https://github.com/cjmatrix/Nexgen-PC-builder) — AI e-commerce platform · [Live](https://nexgenpc.xyz)
 
 **What it is:** a full-stack online store for PC hardware with a custom PC builder. Users browse components, assemble a build, ask AI for a budget build that is checked for compatibility, and pay with PayPal. It also has wallets, coupons, referrals, order tracking and an admin panel.
 
@@ -70,4 +70,4 @@ An intensive, hands-on program where learning means shipping real projects, with
 
 ## 📫 Let's talk
 
-Hiring for an AI or backend role, or want to talk agents, RAG or distributed systems? Email me at **yazeen.dev@gmail.com** or message me on [LinkedIn](https://linkedin.com/in/yazeen-gp).
+Hiring for an AI or backend role, or want to talk agents, RAG or distributed systems? Email me at **yazeen.dev@gmail.com** or message me on [LinkedIn](https://www.linkedin.com/in/yazeen-gp-69b321255).
